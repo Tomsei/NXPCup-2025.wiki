@@ -1,9 +1,9 @@
-[Home](Home)
+**[Home](Home)**
 
 <details open> 
-<summary>Recherche </summary>
+<summary> <b>Recherche<b></summary>
 
-- [Recherche](Recherche)
-- [Recherche-Kamera](Recherche‐Kamera)
+- **[Recherche](Recherche)**
+- **[Recherche-Kamera](Recherche‐Kamera)**
 
 </details>
