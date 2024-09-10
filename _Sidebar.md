@@ -1,6 +1,6 @@
 [Home](Home)
 
-<details> 
+<details open> 
 <summary>Recherche </summary>
 
 - [Recherche](Recherche)
