@@ -36,5 +36,5 @@ Weitere Möglichkeiten zu Lidar Sensoren: [RobotShop](https://eu.robotshop.com/c
 
 
 ### Ideen zur Verwendung:  
-- ggf. Kombination aus zwei Lidar Sensoren (Polulu Distance 5 CM + 50 cm -> doppelte Sicherheit / präzisere Steuerung möglich)
+- ggf. Kombination aus zwei Lidar Sensoren (Polulu Distance 5 CM + 50 cm --> doppelte Sicherheit / präzisere Steuerung möglich)
 - Lidar nicht ganz vorne anbringen: Umgeht die Probleme im ganz direkten Entfernungsbereich
