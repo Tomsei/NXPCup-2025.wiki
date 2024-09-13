@@ -47,7 +47,7 @@ Sammlung aller Relevanten Informationen zu Volt und Ampermeter
 <br>
 <br>
 
-# An-Ausschalter
+## An-Ausschalter
 Sammlung aller Relevanten Informationen zum An-Ausschalter
 
 | Name | Beschreibung | Vorteile | Nachteile | Kosten | Link | weitere Infos |
@@ -59,7 +59,7 @@ Sammlung aller Relevanten Informationen zum An-Ausschalter
 <br>
 <br>
 
-# Spannungswandler
+## Spannungswandler
 Sammlung aller Relevanten Informationen zum Spannungswandler
 
 ### Nutzungsfall
@@ -75,3 +75,31 @@ Sammlung aller Relevanten Informationen zum Spannungswandler
 | :--: | :----------: | :------: | :-------: | :----------------: | :----: | :--: |
 | LM2596S DC-DC to 5V | 5V Wandler | X | X | - Gewicht: 22g <br> - Output 5.2V | 29.79$ | [Alexnld](https://alexnld.com/product/5pcs-lm2596s-dc-dc-24v-12v-to-5v-5a-step-down-power-supply-buck-converter-adjustable-usb-step-down-charging-module)| 
 | **DFR0379** | **DC-DC Buck Converter** | **- bekannt + funktionsfhäig <br> - Output einstellbar** | **X** | **[Dateblatt](https://www.mouser.com/pdfDocs/ProductOverview-DFRobot-DFR0379.pdf)** | **4,56€** | **[Mouser](https://www.mouser.de/ProductDetail/DFRobot/DFR0379?qs=5aG0NVq1C4zPqXmLzkhO%252Bg%3D%3D)** |
+
+<br>
+<br>
+
+## Wifi
+Sammlung aller Relevanten Informationen zum WiFi
+
+### Nutzungsfall
+- Nur für Test und Debugging strecken
+- keine Verwendung bei der Finalen Fahrt!
+
+### Funktionale Anforderungen
+- Übertragungsrate 100 MB/S
+- Einfache Integration (USB-Stick...)
+
+
+
+
+### WiFi Stick
+| Name | Beschreibung | Vorteile | Nachteile | Technische Details | Kosten | Link | 
+| :--: | :----------: | :------: | :-------: | :----------------: | :----: | :--: |
+| TP-Link TL-WN823N | WLAN Mini USB Adapter | - klein + leicht | X | 300 Mbit/s <br> -7g Gewicht | 8,88€ | [Saturn](https://www.saturn.de/de/product/_tp-link-tl-wn823n-n300-1588537.html)
+| **Integration auf anderer Komponente** | **Auf OpenMV Cam vorhanden** | **X** | **X** | **X** | **X** | **X** |
+
+### WiFi Router
+| Name | Beschreibung | Vorteile | Nachteile | Technische Details | Kosten | Link | 
+| :--: | :----------: | :------: | :-------: | :----------------: | :----: | :--: |
+| Eigennutzung | TP-Link Router | kein Kauf notwendig | ggf. nicht Leistungsstark | X | X | X |
