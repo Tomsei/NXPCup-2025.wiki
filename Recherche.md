@@ -43,7 +43,7 @@ Hier werden lediglich die besten Zusammenstellungen der Komponente festgehalten 
 | -                             | - | - | - | - | - | - | - |
 | [Display](Recherche‐Display)                      | 1,3 Zoll OLED I2C | [Az-Delivery](https://www.az-delivery.de/products/1-3zoll-i2c-oled-display) | 8,49 | - günstig + klein <br> - reicht aus | [Datenblatt](https://www.az-delivery.de/products/1-3zoll-i2c-oled-display) | - sollte Lininen anzeigen können <br> - [Mouser Äquivalent](https://www.mouser.de/ProductDetail/SparkFun/LCD-23453?qs=dbcCsuKDzFWY6i0I%252BKeCWA%3D%3D) | &cross; |
 | -                             | - | - | - | - | - | - | - |
-| [WiFi](Recherche‐Display)                          | X | X | X | X | X | - auf Kamera vorliegend  | &cross; |
+| [WiFi](Recherche‐Komponentensammlung)                          | X | X | X | X | X | - auf Kamera vorliegend  | &cross; |
 | [Räder / Reifen](Recherche‐Räder‐Reifen)                | inkludiert im M210R - Car Racing Kit | X | X | X | X | - ggf. Eigenbau <br> - ggf. Alternative kaufen | &cross; |
 
 
