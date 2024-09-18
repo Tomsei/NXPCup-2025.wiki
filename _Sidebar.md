@@ -5,7 +5,7 @@
 
 - **[Recherche](Recherche)**
 - **[Recherche-Autokit](Recherche‐Autokit)**
-- **[Recherche-Display](Recherche-Display)**
+- **[Recherche-Display](Recherche‐Display)**
 - **[Recherche-Distanzmesser](Recherche-Distanzmesser)**
 - **[Recherche-Geschwindigkeitsmessung](Recherche-Geschwindigkeitsmessung)**
 - **[Recherche-IMU](Recherche-IMU)**
