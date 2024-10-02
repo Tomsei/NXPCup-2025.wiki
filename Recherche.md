@@ -46,8 +46,6 @@ Hier werden lediglich die besten Zusammenstellungen der Komponente festgehalten 
 | [LED-Stribes-Anzeige](Recherche‐Komponentensammlung)           | 8 LED Modul | [Mouser](https://www.mouser.de/ProductDetail/Adafruit/1426?qs=GURawfaeGuCyJzBXJgG/Lg%3D%3D) | 5,35€ | - Streifen einfach an Platine anlötbar| [Mouser](https://www.mouser.de/ProductDetail/Adafruit/1426?qs=GURawfaeGuCyJzBXJgG/Lg%3D%3D) | X | &cross; |
 | [Display](Recherche‐Display)   | 392-CSANAVIDISPLAY1 | [Mouser](https://www.mouser.de/ProductDetail/ANAVI-Technology/CS-ANAVI-DISPLAY-1?qs=eP2BKZSCXI7%2F7KnedQ%252Barg%3D%3D) | 6,26€ | - günstig und kleint <br> - reicht aus | [Datenblatt](https://www.mouser.de/datasheet/2/1135/Crowd_Supply_01202021_ANAVI-2066754.pdf) | - nur bei Bedarf einbauen | &cross; | 
 | -                             | - | - | - | - | - | - | - |
-| [Display](Recherche‐Display)                      | 1,3 Zoll OLED I2C | [Az-Delivery](https://www.az-delivery.de/products/1-3zoll-i2c-oled-display) | 8,49 | - günstig + klein <br> - reicht aus | [Datenblatt](https://www.az-delivery.de/products/1-3zoll-i2c-oled-display) | - sollte Lininen anzeigen können <br> - [Mouser Äquivalent](https://www.mouser.de/ProductDetail/SparkFun/LCD-23453?qs=dbcCsuKDzFWY6i0I%252BKeCWA%3D%3D) | &cross; |
-| -                             | - | - | - | - | - | - | - |
 | [WiFi](Recherche‐Komponentensammlung)                          | X | X | X | X | X | - auf Kamera vorliegend  | &cross; |
 | [Räder / Reifen](Recherche‐Räder‐Reifen)                | inkludiert im M210R - Car Racing Kit | X | X | X | X | - ggf. Eigenbau <br> - ggf. Alternative kaufen | &cross; |
 
