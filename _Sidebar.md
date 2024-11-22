@@ -20,5 +20,6 @@
 
 <details open>
 <summary> <b>Einkaufsliste<b></summary>
-- **[Einkaufsliste-Gesamt](Einkaufsliste-Gesamt)**
+
+- **[Einkaufsliste‐Gesamt](Einkaufsliste‐Gesamt)**
 </details
