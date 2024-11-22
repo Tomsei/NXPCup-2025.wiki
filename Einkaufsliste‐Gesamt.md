@@ -34,6 +34,8 @@ Im folgenden ist eine Übersicht über alle notwendigen Komponenten des Hardware
 | :--------: | :----------: | :---------------: | :---: | :------: |
 | Platine | Selbst erstellte Platine zur Verkableung | selbst anfertigen oder [JLCPCPB](https://jlcpcb.com/) | ca. 10€ | &check; |
 | Taster | Taster | [Reichelt](https://www.reichelt.de/kurzhubtaster-6x6mm-hoehe-8-0mm-12v-vertikal-taster-9305-p44586.html) | 2 x 0,20€ = 0,40€ |  &check; | 
+| MPE 149-1-002-F0 Jumper | Platinen Jumper | [Reichelt](https://www.reichelt.de/jumper-2-54-mm-geoeffnet-schwarz-mpe-149-1-002-f0-p119941.html) | 30 x 0,04€ = 1,20€ | &check; |
+| Pin Header | Pin Header unterschiedlier ARt | [Reichelt](https://www.reichelt.de/stiftleisten-2-54-mm-1x50-gerade-mpe-087-1-050-p119891.html) <br> [Reichelt](https://www.reichelt.de/praezisions-sockelstreifen-2-54-mm-50-polig-mpe-006-1-050-p119951.html) <br> [Reichelt](https://www.reichelt.de/praezisions-sockelstreifen-2-54mm-2reihig-64-polig-mpe-006-2-064-p119952.html) | ca. 7€ | &check; | 
 | Adafruit Accessories MCP23017 | I2C 16 Channel IO Expander | [Mouser](https://www.mouser.de/ProductDetail/Adafruit/732?qs=GURawfaeGuDsiwNCtfEn8A%3D%3D) | 6,46€ | &check; |
 | A6E-8104-N | Dip - Switch 8 | [Mouser](https://www.mouser.de/ProductDetail/Omron-Electronics/A6E-8104-N?qs=vyIerDHf%2FmloJqQ30NZRaQ%3D%3D) | 2,02€ | &check; |
 | PTN091-V20125K1A | Poti | [Mouser](https://www.mouser.de/ProductDetail/Same-Sky/PTN091-V20125K1A?qs=IKkN%2F947nfALKHfKrEz9tw%3D%3D) | 2 x 1,33 = 2,66€ | &check; |
@@ -48,7 +50,7 @@ Im folgenden ist eine Übersicht über alle notwendigen Komponenten des Hardware
 | XT-60 Buchse | Kabelanschluss | [Conrad](https://www.conrad.de/de/p/reely-re-6702318-akku-buchse-xt60-vergoldet-1-st-2234106.html) | 1,79€ | &check; |
 | XT-60 Stecker | Kabelanschluss | [Conrad](https://www.conrad.de/de/p/reely-re-6586515-akku-stecker-xt60-3-5-mm-zum-loeten-1-st-2195505.html) | 1,49€ | &check; |
 | Jumperkabel | Jumperkabel | [Conrad](https://www.conrad.de/de/p/joy-it-rb-cb1-025-jumper-kabel-raspberry-pi-13x-drahtbruecken-buchse-13x-drahtbruecken-buchse-30-00-cm-bunt-inkl-pins-1192229.html) | 2 x 3,49€ = 6,98€ | &check; |
-| MPE 149-1-002-F0 Jumper | Platinen Jumper | [reichelt](https://www.reichelt.de/jumper-2-54-mm-geoeffnet-schwarz-mpe-149-1-002-f0-p119941.html) | 30 x 0,04€ = 1,20€ | &check; |
+
 
 
 
