@@ -17,3 +17,8 @@
 - **[Recherche-Servo](Recherche‐Servo)**
 
 </details>
+
+<details open>
+<summary> <b>Einkaufsliste<b></summary>
+- ** **
+</details
